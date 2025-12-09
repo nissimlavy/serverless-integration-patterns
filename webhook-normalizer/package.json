@@ -1,0 +1,40 @@
+{
+  "name": "webhook-normalizer",
+  "version": "1.0.0",
+  "description": "Normalization engine for inconsistent webhook payloads with type detection and mapping",
+  "type": "module",
+  "main": "src/normalize.js",
+  "bin": {
+    "webhook-normalizer": "./cli/demo.js"
+  },
+  "scripts": {
+    "demo": "node cli/demo.js",
+    "demo:all": "node cli/demo.js --all",
+    "demo:typeA": "node cli/demo.js --type typeA",
+    "demo:typeB": "node cli/demo.js --type typeB",
+    "demo:typeC": "node cli/demo.js --type typeC",
+    "test": "NODE_OPTIONS='--experimental-vm-modules' jest",
+    "test:watch": "NODE_OPTIONS='--experimental-vm-modules' jest --watch",
+    "test:coverage": "NODE_OPTIONS='--experimental-vm-modules' jest --coverage"
+  },
+  "keywords": [
+    "webhook",
+    "normalization",
+    "data-transformation",
+    "schema-mapping",
+    "etl"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "transform": {}
+  }
+}
+

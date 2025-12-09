@@ -1,0 +1,80 @@
+{
+  "subscriptionType": "contact.creation",
+  "portalId": 12345678,
+  "objectId": 987654321,
+  "eventId": 100,
+  "occurredAt": 1705312800000,
+  "changeSource": "FORM",
+  "appId": 123456,
+  "attemptNumber": 0,
+  "subscriptionId": 999999,
+  "properties": {
+    "email": {
+      "value": "jane.smith@techinnovators.com",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "firstname": {
+      "value": "Jane",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "lastname": {
+      "value": "Smith",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "phone": {
+      "value": "+1-555-987-6543",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "company": {
+      "value": "Tech Innovators Inc",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "jobtitle": {
+      "value": "Marketing Director",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "lifecyclestage": {
+      "value": "lead",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "hs_lead_status": {
+      "value": "NEW",
+      "timestamp": 1705312800000,
+      "source": "CALCULATED",
+      "sourceId": null
+    },
+    "hs_analytics_source": {
+      "value": "ORGANIC_SEARCH",
+      "timestamp": 1705312800000,
+      "source": "ANALYTICS",
+      "sourceId": null
+    },
+    "industry": {
+      "value": "COMPUTER_SOFTWARE",
+      "timestamp": 1705312800000,
+      "source": "FORM",
+      "sourceId": "form_submission_123"
+    },
+    "createdate": {
+      "value": 1705312800000,
+      "timestamp": 1705312800000,
+      "source": "SYSTEM",
+      "sourceId": null
+    }
+  }
+}
+

@@ -1,0 +1,28 @@
+{
+  "name": "stripe-webhook-pipeline",
+  "version": "1.0.0",
+  "description": "Production-ready Stripe webhook intake pipeline for AWS Lambda",
+  "type": "module",
+  "main": "src/handler.js",
+  "scripts": {
+    "start": "node src/handler.js",
+    "test:local": "node localTest/sendTestEvent.js",
+    "deploy": "zip -r function.zip src package.json node_modules"
+  },
+  "keywords": [
+    "stripe",
+    "webhook",
+    "aws-lambda",
+    "payments",
+    "serverless"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "stripe": "^14.10.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

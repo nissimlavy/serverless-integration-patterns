@@ -1,0 +1,114 @@
+{
+  "leads": [
+    {
+      "id": "lead_006",
+      "firstName": "Diana",
+      "lastName": "Martinez",
+      "email": "diana.m@financegroup.com",
+      "phone": "+1-555-0106",
+      "company": "Finance Group LLC",
+      "title": "CFO",
+      "address": {
+        "street": "888 Wall Street",
+        "city": "Boston",
+        "state": "MA",
+        "zip": "02101",
+        "country": "US"
+      },
+      "source": "cold_email",
+      "status": "new",
+      "score": 55,
+      "createdAt": "2024-01-20T10:15:00Z",
+      "updatedAt": "2024-01-20T10:15:00Z"
+    },
+    {
+      "id": "lead_007",
+      "firstName": "Edward",
+      "lastName": "Garcia",
+      "email": "edward.g@healthtech.io",
+      "phone": "+1-555-0107",
+      "company": "HealthTech Solutions",
+      "title": "Product Manager",
+      "address": {
+        "street": "100 Medical Center Dr",
+        "city": "Seattle",
+        "state": "WA",
+        "zip": "98101",
+        "country": "US"
+      },
+      "source": "website",
+      "status": "qualified",
+      "score": 82,
+      "createdAt": "2024-01-21T14:30:00Z",
+      "updatedAt": "2024-01-24T11:45:00Z"
+    },
+    {
+      "id": "lead_008",
+      "firstName": "Fiona",
+      "lastName": "Taylor",
+      "email": "fiona.t@retailbiz.com",
+      "phone": "+1-555-0108",
+      "company": "Retail Biz Corp",
+      "title": "Operations Director",
+      "address": {
+        "street": "200 Commerce Way",
+        "city": "Dallas",
+        "state": "TX",
+        "zip": "75201",
+        "country": "US"
+      },
+      "source": "partner",
+      "status": "contacted",
+      "score": 75,
+      "createdAt": "2024-01-22T09:00:00Z",
+      "updatedAt": "2024-01-25T10:00:00Z"
+    },
+    {
+      "id": "lead_009",
+      "firstName": "George",
+      "lastName": "Anderson",
+      "email": "george.a@consulting.co",
+      "phone": "+1-555-0109",
+      "company": "Anderson Consulting",
+      "title": "Senior Consultant",
+      "address": {
+        "street": "500 Business Park",
+        "city": "Denver",
+        "state": "CO",
+        "zip": "80201",
+        "country": "US"
+      },
+      "source": "linkedin",
+      "status": "new",
+      "score": 40,
+      "createdAt": "2024-01-23T16:45:00Z",
+      "updatedAt": "2024-01-23T16:45:00Z"
+    },
+    {
+      "id": "lead_010",
+      "firstName": "Hannah",
+      "lastName": "Wilson",
+      "email": "hannah.w@edtech.edu",
+      "phone": "+1-555-0110",
+      "company": "EdTech Academy",
+      "title": "Director of Learning",
+      "address": {
+        "street": "750 University Ave",
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701",
+        "country": "US"
+      },
+      "source": "conference",
+      "status": "qualified",
+      "score": 88,
+      "createdAt": "2024-01-24T11:00:00Z",
+      "updatedAt": "2024-01-26T15:30:00Z"
+    }
+  ],
+  "hasNextPage": false,
+  "totalPages": 2,
+  "currentPage": 2,
+  "totalRecords": 10
+}
+
